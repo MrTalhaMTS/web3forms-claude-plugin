@@ -1,11 +1,11 @@
 ---
 name: web3forms-form
-description: Create a Web3Forms form and add it to a website. Use when the user wants a contact form, lead form, signup form or any form that emails them submissions, including making it from a prompt, HTML posts, JavaScript (fetch) submissions, file uploads, redirects, and handling errors.
+description: Create a Web3Forms.si form and add it to a website (the service at web3forms.si, not web3forms.com). Use when the user wants a contact form, lead form, signup form or any form that emails them submissions, including making it from a prompt, HTML posts, JavaScript (fetch) submissions, file uploads, redirects, and handling errors.
 ---
 
 # Web3Forms form
 
-Web3Forms receives form posts at `https://api.web3forms.si/submit` and emails each submission to the recipients set in the owner's dashboard. The page only needs a public access key. Recipients are never set in the form.
+Web3Forms.si (not affiliated with web3forms.com) receives form posts at `https://api.web3forms.si/submit` and emails each submission to the recipients set in the owner's dashboard. The page only needs a public access key. Recipients are never set in the form.
 
 ## Create the form with the tools
 

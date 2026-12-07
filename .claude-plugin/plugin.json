@@ -1,9 +1,9 @@
 {
-  "name": "web3forms",
-  "version": "0.2.0",
-  "description": "Create Web3Forms forms from a prompt and add them to any website. Submissions are emailed to you.",
+  "name": "web3forms-si",
+  "version": "0.3.0",
+  "description": "Create Web3Forms.si forms from a prompt and add them to any website. Submissions are emailed to you. Not affiliated with web3forms.com.",
   "author": {
-    "name": "Web3Forms"
+    "name": "Web3Forms.si"
   },
   "homepage": "https://web3forms.si",
   "license": "MIT",

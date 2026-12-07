@@ -1,12 +1,12 @@
 {
-  "name": "web3forms",
-  "description": "Web3Forms plugins for Claude",
-  "owner": { "name": "Web3Forms" },
+  "name": "web3forms-si",
+  "description": "Web3Forms.si plugins for Claude",
+  "owner": { "name": "Web3Forms.si" },
   "plugins": [
     {
-      "name": "web3forms",
+      "name": "web3forms-si",
       "source": "./",
-      "description": "Create Web3Forms forms from a prompt and add them to any website."
+      "description": "Create Web3Forms.si forms from a prompt and add them to any website."
     }
   ]
 }
