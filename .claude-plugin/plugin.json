@@ -1,0 +1,20 @@
+{
+  "name": "web3forms",
+  "version": "0.2.0",
+  "description": "Create Web3Forms forms from a prompt and add them to any website. Submissions are emailed to you.",
+  "author": {
+    "name": "Web3Forms"
+  },
+  "homepage": "https://web3forms.si",
+  "license": "MIT",
+  "keywords": [
+    "forms",
+    "contact-form",
+    "email",
+    "web3forms"
+  ],
+  "documentationUrl": "https://web3forms.si/docs",
+  "privacyPolicyUrl": "https://web3forms.si/privacy",
+  "termsOfServiceUrl": "https://web3forms.si/terms",
+  "supportUrl": "https://web3forms.si/contact"
+}

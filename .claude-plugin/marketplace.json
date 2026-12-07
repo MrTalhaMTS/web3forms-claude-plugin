@@ -1,0 +1,12 @@
+{
+  "name": "web3forms",
+  "description": "Web3Forms plugins for Claude",
+  "owner": { "name": "Web3Forms" },
+  "plugins": [
+    {
+      "name": "web3forms",
+      "source": "./",
+      "description": "Create Web3Forms forms from a prompt and add them to any website."
+    }
+  ]
+}
