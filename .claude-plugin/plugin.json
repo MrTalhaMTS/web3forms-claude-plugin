@@ -1,5 +1,7 @@
 {
   "name": "web3forms-si",
+  "displayName": "Web3Forms.si",
+  "repository": "https://github.com/MrTalhaMTS/web3forms-claude-plugin",
   "version": "0.3.0",
   "description": "Create Web3Forms.si forms from a prompt and add them to any website. Submissions are emailed to you. Not affiliated with web3forms.com.",
   "author": {
