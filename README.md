@@ -4,6 +4,15 @@ Made by MrTalhaMTS for the form service at [web3forms.si](https://web3forms.si).
 
 Create forms with a prompt. Ask Claude for "a quote request form with name, email, budget and project details" and it creates the form in your account, publishes it, and gives you the HTML for your site (plus a shareable page where hosted forms are available). Submissions are emailed to you.
 
+## Where data goes
+
+The plugin talks to one service, web3forms.si, at `api.web3forms.si`. It runs no code or hooks on your computer.
+
+- **From Claude:** only what a form tool needs, that is the form's name, fields, settings (such as the recipient or redirect address) and, when you ask for a test, a test submission. It does not upload your project files, code or conversation.
+- **From your website:** a form made with it posts what your visitors type (and any files, if you turn uploads on) from their browser to `api.web3forms.si/submit`. The service stores it according to your retention setting and emails it to your verified recipients. Integrations you set up in the dashboard receive copies.
+
+Tell your visitors about this in your own privacy notice. Details: [web3forms.si/privacy](https://web3forms.si/privacy).
+
 ## Install
 
 In Claude Code:

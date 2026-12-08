@@ -8,7 +8,7 @@
     {
       "name": "free-html-forms",
       "source": "./",
-      "description": "Create HTML forms from a prompt and add them to any website."
+      "description": "Create HTML forms with the form service at web3forms.si; submissions go to that service and are emailed to you."
     }
   ]
 }

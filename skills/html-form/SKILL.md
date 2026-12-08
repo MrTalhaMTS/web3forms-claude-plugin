@@ -1,11 +1,17 @@
 ---
 name: html-form
-description: Create an HTML form and add it to a website, using the form service at web3forms.si. Use when the user wants a contact form, lead form, signup form or any form that emails them submissions, including making it from a prompt, HTML posts, JavaScript (fetch) submissions, file uploads, redirects, and handling errors.
+description: Create an HTML form for a website using the form service at web3forms.si, which receives the submissions and emails them to the site owner. Use when the user asks for a web3forms.si form, or wants a form emailed to them without their own backend and agrees to use this service. Covers HTML posts, JavaScript (fetch) submissions, file uploads, redirects and errors. Not for projects that already have a form backend or another form service.
 ---
 
 # HTML form
 
 The service at web3forms.si (independent, not affiliated with web3forms.com) receives form posts at `https://api.web3forms.si/submit` and emails each submission to the recipients set in the owner's dashboard. The page only needs a public access key. Recipients are never set in the form.
+
+## Say where the data goes first
+
+Before you create a form or put the endpoint into someone's code, tell the user in one sentence that visitors' submissions will be sent to web3forms.si (`api.web3forms.si`), stored there and emailed to them, and carry on only if they want that. If they didn't ask for this service, offer it as one option. Never replace an existing form backend or add this endpoint to a form without their agreement.
+
+Send the tools only the form's name, fields and settings. Never pass them source code, file contents, secrets, visitor data or the conversation.
 
 ## Create the form with the tools
 
@@ -26,7 +32,7 @@ A new recipient address has to be verified in the dashboard first. The tools can
    - **JavaScript (fetch)**: send JSON or `FormData` and read `success` from the response. Use this when the page must show its own message.
 3. **Add the fields.** Use `name` attributes for every field. Include the hidden `access_key` input. Add a honeypot: a text input named `botcheck` that people never see or fill in (hide it off-screen with CSS). If it is filled, the server reports success but stores nothing.
 4. **Handle the response.** For JSON, a success is `200 { "success": true, "status": "accepted", "submission_id": "sub_..." }`. Errors look like `{ "success": false, "error": { "code", "message" } }`. Show `error.message` to the user and retry only on `503 temporarily_unavailable`.
-5. **Test.** Submit once against the staging endpoint if the user has one (`https://api-staging.web3forms.si/submit`). Confirm the response, then remove any test data.
+5. **Test, only if the user wants it.** Send one submission with made-up values, never real visitor data, confirm the response, and tell the user they can delete it in the dashboard.
 
 ## Rules
 
