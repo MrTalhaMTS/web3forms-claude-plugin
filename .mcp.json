@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "web3forms": {
+    "forms": {
       "type": "http",
       "url": "https://api.web3forms.si/mcp"
     }

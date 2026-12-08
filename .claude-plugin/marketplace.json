@@ -1,12 +1,14 @@
 {
-  "name": "web3forms-si",
-  "description": "Web3Forms.si plugins for Claude",
-  "owner": { "name": "Web3Forms.si" },
+  "name": "free-html-forms",
+  "description": "Free HTML Forms for Claude",
+  "owner": {
+    "name": "MrTalhaMTS"
+  },
   "plugins": [
     {
-      "name": "web3forms-si",
+      "name": "free-html-forms",
       "source": "./",
-      "description": "Create Web3Forms.si forms from a prompt and add them to any website."
+      "description": "Create HTML forms from a prompt and add them to any website."
     }
   ]
 }

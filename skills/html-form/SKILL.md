@@ -1,15 +1,15 @@
 ---
-name: web3forms-form
-description: Create a Web3Forms.si form and add it to a website (the service at web3forms.si, not web3forms.com). Use when the user wants a contact form, lead form, signup form or any form that emails them submissions, including making it from a prompt, HTML posts, JavaScript (fetch) submissions, file uploads, redirects, and handling errors.
+name: html-form
+description: Create an HTML form and add it to a website, using the form service at web3forms.si. Use when the user wants a contact form, lead form, signup form or any form that emails them submissions, including making it from a prompt, HTML posts, JavaScript (fetch) submissions, file uploads, redirects, and handling errors.
 ---
 
-# Web3Forms form
+# HTML form
 
-Web3Forms.si (not affiliated with web3forms.com) receives form posts at `https://api.web3forms.si/submit` and emails each submission to the recipients set in the owner's dashboard. The page only needs a public access key. Recipients are never set in the form.
+The service at web3forms.si (independent, not affiliated with web3forms.com) receives form posts at `https://api.web3forms.si/submit` and emails each submission to the recipients set in the owner's dashboard. The page only needs a public access key. Recipients are never set in the form.
 
 ## Create the form with the tools
 
-When the `web3forms` MCP tools are available (the user signs in once in the browser), do the work instead of explaining it:
+When the `forms` MCP tools are available (the user signs in once in the browser), do the work instead of explaining it:
 
 1. For an existing form, find it with `list_forms`. For a new one, call `create_form` with a name and the fields the user described (or a `template`: contact, lead, feedback, newsletter, appointment, survey). Leave `recipient_email` out to use the user's own address.
 2. Paste the returned `html` into their site. If `hosted_url` is set, offer that link too; when it is null, there is no hosted page.
@@ -20,7 +20,7 @@ A new recipient address has to be verified in the dashboard first. The tools can
 
 ## Steps without the tools, or for hand-written markup
 
-1. **Get the access key.** Use the one `create_form` returned, or ask the user for their `access_key` (it starts with `pk_`). It is public and may sit in the page HTML. If they don't have one, point them to the Web3Forms dashboard. Never ask for account passwords or API tokens.
+1. **Get the access key.** Use the one `create_form` returned, or ask the user for their `access_key` (it starts with `pk_`). It is public and may sit in the page HTML. If they don't have one, point them to the dashboard at web3forms.si. Never ask for account passwords or API tokens.
 2. **Pick the submission style:**
    - **Plain HTML form** (simplest, no JavaScript): `method="POST"` with `action="https://api.web3forms.si/submit"`. The browser gets a hosted thank-you page or a redirect.
    - **JavaScript (fetch)**: send JSON or `FormData` and read `success` from the response. Use this when the page must show its own message.

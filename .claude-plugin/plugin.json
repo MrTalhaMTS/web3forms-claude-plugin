@@ -1,19 +1,19 @@
 {
-  "name": "web3forms-si",
-  "displayName": "Web3Forms.si",
+  "name": "free-html-forms",
+  "displayName": "Free HTML Forms",
   "repository": "https://github.com/MrTalhaMTS/web3forms-claude-plugin",
-  "version": "0.3.0",
-  "description": "Create Web3Forms.si forms from a prompt and add them to any website. Submissions are emailed to you. Not affiliated with web3forms.com.",
+  "version": "0.4.0",
+  "description": "Create HTML forms from a prompt and add them to any website. Submissions are emailed to you. Free plan available.",
   "author": {
-    "name": "Web3Forms.si"
+    "name": "MrTalhaMTS"
   },
   "homepage": "https://web3forms.si",
   "license": "MIT",
   "keywords": [
     "forms",
+    "html-forms",
     "contact-form",
-    "email",
-    "web3forms"
+    "email"
   ],
   "documentationUrl": "https://web3forms.si/docs",
   "privacyPolicyUrl": "https://web3forms.si/privacy",
