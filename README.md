@@ -24,19 +24,11 @@ In Claude Code:
 ## What it includes
 
 - **MCP server** `https://api.web3forms.si/mcp`: list, create, edit and test forms. The first use opens your browser to sign in and choose a workspace (owners and admins only).
-- **Skill `html-form`**: how to add a form to a site, including hand-written HTML, JavaScript submissions, file uploads, redirects and error handling.
+- **Skill `html-form`**: tells Claude how to use those tools, and to say where submissions go before it makes a form.
 
 ## What the connection can do
 
 It can see your forms (including recipient addresses), create, change, publish and disable them, and send test submissions. It cannot read submissions, change billing, add recipients or delete forms. Disconnect it at any time under **API tokens** in the dashboard.
-
-## Using an API token instead
-
-In clients without browser sign-in, add the server with a `forms:write` API token:
-
-```bash
-claude mcp add --transport http forms https://api.web3forms.si/mcp --header "Authorization: Bearer fapi_..."
-```
 
 ## Example prompts
 

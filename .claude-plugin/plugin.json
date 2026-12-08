@@ -2,7 +2,7 @@
   "name": "free-html-forms",
   "displayName": "Free HTML Forms",
   "repository": "https://github.com/MrTalhaMTS/web3forms-claude-plugin",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Create HTML forms from a prompt for your website, using the form service at web3forms.si. Forms post to api.web3forms.si, which stores submissions and emails them to you. Claude sends the service only form names, fields and settings. Free plan available.",
   "author": {
     "name": "MrTalhaMTS"
