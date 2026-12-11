@@ -2,8 +2,8 @@
   "name": "free-html-forms",
   "displayName": "Free HTML Forms",
   "repository": "https://github.com/MrTalhaMTS/web3forms-claude-plugin",
-  "version": "0.4.2",
-  "description": "Create HTML forms from a prompt for your website, using the form service at web3forms.si. Forms post to api.web3forms.si, which stores submissions and emails them to you. Claude sends the service only form names, fields and settings. Free plan available.",
+  "version": "0.4.3",
+  "description": "Create HTML forms from a prompt for your website with the form service at web3forms.si. The plugin connects to that one service only (api.web3forms.si). After you agree, Claude sends it only the form's name, fields and settings: never your files, code or conversation. Forms you publish post visitors' entries to the same service, which stores them and emails them to you. Free plan available.",
   "author": {
     "name": "MrTalhaMTS"
   },
@@ -15,8 +15,5 @@
     "contact-form",
     "email"
   ],
-  "documentationUrl": "https://web3forms.si/docs",
-  "privacyPolicyUrl": "https://web3forms.si/privacy",
-  "termsOfServiceUrl": "https://web3forms.si/terms",
-  "supportUrl": "https://web3forms.si/contact"
+  "privacyPolicyUrl": "https://web3forms.si/privacy"
 }
